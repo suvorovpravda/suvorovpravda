@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="180" viewBox="0 0 495 180" role="img" aria-labelledby="title desc">
+<title id="title">Ardoise3967 · Activité open source</title><desc id="desc">Une pull request WacOS ouverte en brouillon, 196 traductions proposées en français et russe, trois dépôts actifs publics.</desc>
+<rect x="1" y="1" width="493" height="178" rx="8" fill="#F7F1E5" stroke="#C2C2B0"/>
+<path d="M22 30h16m-8-8v16" stroke="#C99238" stroke-width="2.5" stroke-linecap="round"/>
+<text x="48" y="35" fill="#314D36" font-family="Georgia,serif" font-size="18" font-weight="bold">Ardoise3967 · Open source</text>
+<g font-family="Verdana,Arial,sans-serif" font-size="12" fill="#263831"><text x="24" y="71">Projets publics actifs</text><text x="24" y="98">Traductions proposées</text><text x="24" y="125">PR WacOS en revue (brouillon)</text></g>
+<g font-family="Verdana,Arial,sans-serif" font-size="16" font-weight="bold" fill="#314D36" text-anchor="end"><text x="292" y="72">3</text><text x="292" y="99">196</text><text x="292" y="126">1</text></g>
+<circle cx="410" cy="96" r="39" fill="none" stroke="#AAB59A" stroke-width="7"/><path d="M410 57a39 39 0 1 1-37.1 51" fill="none" stroke="#314D36" stroke-width="7" stroke-linecap="round"/><text x="410" y="91" fill="#314D36" font-family="Verdana,Arial,sans-serif" font-weight="bold" font-size="17" text-anchor="middle">FR</text><text x="410" y="111" fill="#314D36" font-family="Verdana,Arial,sans-serif" font-size="11" text-anchor="middle">EN · RU</text>
+<text x="24" y="159" fill="#49473E" font-family="Verdana,Arial,sans-serif" font-size="10">État vérifié · 01.01.2027 · pas de statistiques privées</text></svg>
