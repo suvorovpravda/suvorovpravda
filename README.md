@@ -11,6 +11,8 @@
 
 </div>
 
+**[Organisation et missions · Organization and roles · Организация и задачи](https://github.com/suvorovpravda/FORUM/blob/main/ORGANISATION.md)**
+
 ## Projets publics / Public projects / Публичные проекты
 
 | Projet | FR · EN · RU |
