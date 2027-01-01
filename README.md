@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**suvorovpravda/suvorovpravda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ardoise3967
+### Ardoise & Associés · Ingénierie numérique & logiciels local-first
 
-Here are some ideas to get you started:
+[Site officiel](https://ardoise-associes.ch/) · [FORUM](https://github.com/suvorovpravda/FORUM) · [OFFICINA](https://github.com/suvorovpravda/Forge-3967-Labs)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Activité open source](assets/activite-public.svg)](https://github.com/suvorovpravda?tab=repositories)
+
+[![Écosystème Ardoise](assets/projets-publics.svg)](https://github.com/suvorovpravda/FORUM)
+
+</div>
+
+## Projets publics / Public projects / Публичные проекты
+
+| Projet | FR · EN · RU |
+|---|---|
+| [FORUM](https://github.com/suvorovpravda/FORUM) | Vitrine et état des travaux · Public showcase · Публичная витрина |
+| [OFFICINA](https://github.com/suvorovpravda/Forge-3967-Labs) | Laboratoire de contributions · Open collaboration lab · Лаборатория открытых вкладов |
+| [WacOS](https://github.com/suvorovpravda/WacOS) | Fork de contribution non commercial · Non-commercial contribution fork · Некоммерческий вклад |
+
+**Contribution en cours / Work in review / Вклад на рассмотрении :** [WacOS #1737](https://github.com/renzyxreal/WacOS/pull/1737) — 196 traductions FR/RU proposées, PR en brouillon / proposed translations, draft PR / предложенные переводы, черновик PR.
+
+## Principes / Principles / Принципы
+
+Rust · C/C++ · WebAssembly · Local-first AI · Reproducible tests
+
+Confidentialité par défaut, preuves vérifiables et respect des auteurs et licences. / Privacy by default, verifiable evidence, respect for authors and licenses. / Конфиденциальность по умолчанию, проверяемые доказательства, уважение к авторам и лицензиям.
+
+[État public actualisé · Current public status · Актуальное состояние](https://github.com/suvorovpravda/FORUM/blob/main/STATUS.md)
